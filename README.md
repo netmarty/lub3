@@ -36,3 +36,4 @@
 ## Схемы
 Сортировка Шелла: https://github.com/netmarty/lub3/blob/main/%D0%A8%D0%B5%D0%BB%D0%BB%D0%B0.png
 Сортировка вставкам: https://github.com/netmarty/lub3/blob/main/%D0%92%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.png
+Угадай ответ: https://github.com/netmarty/lub3/blob/main/%D0%A3%D0%B3%D0%B0%D0%B4%D0%B0%D0%B9%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82.png
